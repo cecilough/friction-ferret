@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "demand-discovery": {
+      "url": "https://mcp.demanddiscovery.ai/api/mcp"
+    }
+  }
+}
