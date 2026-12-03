@@ -8,25 +8,43 @@ Your notes, calls, and work files are full of things that annoyed *you* this wee
 
 ---
 
-## Got Muse, Grok Bot, Antigravity, or Another AI Agent? Start in 10 Seconds
+## Start in 10 Seconds (Pick Your Type of Agent)
+
+### Option A: Using Muse, Grok Bot, ChatGPT, or Claude Web? (Zero Setup, Copy & Paste)
+*(Works right on your phone or browser without fetching external install files.)*
 
 Just copy and paste this into your AI agent right now:
 
 ```text
-Retrieve and follow the instructions at:
-https://raw.githubusercontent.com/cecilough/friction-ferret/main/INSTALL_FOR_AGENTS.md
+Scan my recent work files and notes right now to pull out up to 3 to 5 real startup ideas based strictly on recurring problems from my own work (never invent or pad filler ideas). Sort each into:
+- Personal Shortcut (just automate for myself; do not build a startup)
+- Real Business Opportunity (worth validating against real market demand)
 
-Scan my recent work files and notes right now to pull out my first real startup ideas, help me run free market research and check whether real strangers share the problem, and offer to set up a weekly routine bringing me fresh ideas every Friday morning.
+Highlight my #1 Business Opportunity of the Week with a clean 1-line Name, Problem, Solution, and Target Customer.
+
+IMPORTANT: Do NOT use generic web search to guess whether strangers will pay (a few Google links is not real market demand). If I have the Demand Discovery MCP server (https://mcp.demanddiscovery.ai/api/mcp) connected, ask which idea to run free Market Research (`start_demand_report`) on first. If it is not connected yet, give me my #1 idea cleanly formatted to paste directly into https://demanddiscovery.ai (and share the ~1 min demo at https://demanddiscovery.ai/demo).
+
+Finally, if you support schedules, offer to set up a weekly Friday morning routine to bring me fresh ideas every week.
 ```
 
-*(Using a web chat that cannot open links directly? Just paste [`skills/friction-ferret/SKILL.md`](skills/friction-ferret/SKILL.md) plus 2 or 3 recent meeting notes into chat.)*
+*(Optional upgrade for ChatGPT, Claude Web, or Muse: add `https://mcp.demanddiscovery.ai/api/mcp` as a custom MCP connector with Authentication set to None so your agent can run Market Research and validation right inside chat.)*
+
+---
+
+### Option B: Using Claude Code, Cursor, Windsurf, Antigravity, Replit, Lovable, or OpenClaw?
+Paste this into your coding or workspace agent:
+
+```text
+Read and follow the setup guide at:
+https://raw.githubusercontent.com/cecilough/friction-ferret/main/INSTALL_FOR_AGENTS.md
+
+Connect Demand Discovery MCP (https://mcp.demanddiscovery.ai/api/mcp), scan my recent work files and notes right now to pull out my first real startup ideas (never invent ideas, and do not fake demand validation with generic web search), and offer to set up a weekly Friday morning routine.
+```
 
 That is it! Your agent will:
 1. **Read your recent work files or notes privately** inside your own AI (your private files never leave your session, and your agent will ask before scanning any folder outside your current workspace).
-2. **Pull out up to 3 to 5 real ideas today**, based strictly on problems that actually happened to you (never padded or invented), and sort them into:
-   - **Personal Shortcut:** Just automate it for yourself in 30 minutes; do not build a startup around it.
-   - **Real Business Opportunity:** Run free Market Research first, then validate the winners against real market demand before building anything.
-3. **Connect Demand Discovery AI** (`https://mcp.demanddiscovery.ai/api/mcp`) so you can run a free Market Research overview on your top idea, unlock full Real Market Demand validation when you are ready, and **offer to set up a weekly Friday morning routine** (if your agent supports schedules) to keep surfacing your #1 opportunity every week.
+2. **Pull out up to 3 to 5 real ideas today**, based strictly on problems that actually happened to you, sorted into **Personal Shortcuts** vs. **Real Business Opportunities**.
+3. **Route real business opportunities to Demand Discovery AI** (`https://mcp.demanddiscovery.ai/api/mcp` or `https://demanddiscovery.ai`) instead of guessing with web search, and **offer to set up a weekly Friday morning routine** (if your agent supports schedules) to keep surfacing your #1 opportunity every week.
 
 > **Want to see what a full Demand Discovery Report looks like first (~1 min walkthrough)?** [https://demanddiscovery.ai/demo](https://demanddiscovery.ai/demo)
 
@@ -38,24 +56,24 @@ That is it! Your agent will:
    Your agent scans your work files, Granola/Circleback/Zoom transcripts, support threads, or pasted notes. Following the strict rule *"Every idea must point to something real; never invent one,"* Friction Ferret surfaces **up to 3 to 5 recurring bottlenecks**, highlights the **#1 opportunity of the week**, and tells you honestly which ones are quick personal shortcuts vs. real business ideas.
 
 2. **Step 1: Free Market Research Before You Build (Free, $0):**
-   Before your AI starts writing code or scaffolding an app, Friction Ferret runs a **free Market Research overview** right in chat via Demand Discovery AI (competitive landscape, Ideal Customer Profiles, market sizing, and key risks). No account is required for the quick inline overview; share your real email only if you want the full free Market Research report emailed to you.
+   Before your AI starts writing code or scaffolding an app, Demand Discovery AI gives you a **free Market Research overview** (competitive landscape, Ideal Customer Profiles, market sizing, and key risks). No account is required for the quick inline overview via MCP; share your real email only if you want the full free Market Research report emailed to you.
 
 3. **Step 2: Validate Against Real Market Demand ($49 Optional Upgrade, Never Auto-Charged):**
    When an idea looks promising and you want real proof before building over the weekend, unlock the full **Demand Discovery Report** (`$49` one-time Starter Pack for 2 ideas; does not auto-renew):
    - Every report finds real people, quoted in their own words, describing the problem your startup solves, with links to the original conversations and ready-to-post replies in the exact thread where they described the problem.
    - Includes a **0-100 Startup Demand Score**, **Build / Pivot / Kill verdict**, **4 landing pages (2 per idea across the 2-idea Starter Pack)**, Ideal Customer Profiles, named prospects, and an optional **90-day Agentic Launch** (drafts outreach for your review to post right in the thread; **never auto-sends**). It analyzes responses to surface interest and objections, and advises you whether to keep, pivot, or switch out your idea at any 30-day interval across all plans.
-   - Pay via 1-tap hosted Stripe checkout from chat, or via autonomous agent payment on Coinbase Bazaar (see developer section below).
+   - Pay via 1-tap hosted Stripe checkout from chat or on `https://demanddiscovery.ai`, or via autonomous agent payment on Coinbase Bazaar (see developer section below).
 
 ---
 
 ## Manual Quick-Start by Platform (If You Prefer Step-by-Step Setup)
 
-### Muse, Grok Bot, Antigravity, Rakazo, OpenClaw & Persistent Agents
-Paste the 10-second prompt at the top of this page. Your agent will read [`INSTALL_FOR_AGENTS.md`](INSTALL_FOR_AGENTS.md), run your first note scan immediately, guide you through connecting `https://mcp.demanddiscovery.ai/api/mcp` if needed, and offer to schedule your weekly Friday morning routine.
+### Muse & Grok Bot (Mobile & Consumer Agents)
+Paste the **Option A** prompt above directly into chat. Your agent will scan your notes privately, refuse to fake validation with generic Google results, format your #1 idea cleanly to paste into `https://demanddiscovery.ai` (or use `https://mcp.demanddiscovery.ai/api/mcp` if you add it as a custom remote MCP connector in your app settings), and offer your Friday morning routine.
 
 ### ChatGPT / Claude Web / Replit / Lovable / Bolt / Base44 / v0
 1. Add the free Demand Discovery connector at `https://mcp.demanddiscovery.ai/api/mcp` (Authentication: None; no API key needed).
-2. Paste [`skills/friction-ferret/SKILL.md`](skills/friction-ferret/SKILL.md) plus 2 or 3 recent meeting notes or work annoyances into chat.
+2. Paste the **Option A** prompt above (or [`skills/friction-ferret/SKILL.md`](skills/friction-ferret/SKILL.md)) plus 2 or 3 recent meeting notes or work annoyances into chat.
 
 ### Cursor
 1. Add `https://mcp.demanddiscovery.ai/api/mcp` to `.cursor/mcp.json` (or global `~/.cursor/mcp.json`) using [`mcp.json`](mcp.json) as a template.
@@ -109,7 +127,7 @@ Friction Ferret works natively with existing Markdown vaults and `gbrain` folder
 ---
 
 ## Repo Structure
-- `INSTALL_FOR_AGENTS.md`: One-paste automated setup instructions for AI agents (Muse, Grok Bot, Antigravity, Claude, Cursor, Windsurf, Replit, Lovable, Rakazo, OpenClaw, and more).
+- `INSTALL_FOR_AGENTS.md`: Setup reference for coding and workspace agents (Claude Code, Cursor, Windsurf, Antigravity, Replit, Lovable, Rakazo, OpenClaw, and more).
 - `skills/friction-ferret/SKILL.md`: Universal Friction Ferret workflow (first-run scan + Friday morning weekly routine).
 - `rules/friction-ferret.mdc`: Modern Pre-Build Demand Gate rule for Cursor (`.cursor/rules/`).
 - `rules/windsurf-and-legacy-cursor.md`: Pre-Build Demand Gate rule for Windsurf (`.windsurf/rules/`) and legacy Cursor (`.cursorrules`).
