@@ -8,40 +8,47 @@ Your notes, calls, and work files are full of things that annoyed *you* this wee
 
 ---
 
-## Start in 10 Seconds (Pick Your Type of Agent)
+## Start in 2 Simple Steps (No Coding Required)
 
-### Option A: Using Muse, Grok Bot, ChatGPT, or Claude Web? (Phone & Browser Agents)
-*(Works right on your phone or browser without fetching external GitHub install files.)*
+### Step 1: Connect Demand Discovery to Your AI (Free, 5 Seconds)
+Pick the AI app you use:
 
-**Step 1 (5 Seconds - Recommended for ChatGPT, Claude Web & Muse):** Add the free Demand Discovery connector in your app's **Connectors / MCP** settings using this URL (Authentication: **None**, no login or API key needed):
-`https://mcp.demanddiscovery.ai/api/mcp`
+- **Meta Muse (iPhone / Android / Web):** Open a Muse chat and send this short message (Muse connects new tools right inside chat):
+  ```text
+  Connect a new tool for me called Demand Discovery using https://mcp.demanddiscovery.ai/api/mcp (no login or API key needed).
+  ```
+- **Grok / Grok Bot:** Send this message in Grok Bot chat and tap **Approve**:
+  ```text
+  Add a custom connector called Demand Discovery at https://mcp.demanddiscovery.ai/api/mcp
+  ```
+  *(Or on Grok Web: go to `https://grok.com/connectors` -> **+ Add Connector** -> **Other / Custom** -> paste `https://mcp.demanddiscovery.ai/api/mcp`.)*
+- **ChatGPT:** Open **Settings -> Connectors -> Add custom connector**, paste `https://mcp.demanddiscovery.ai/api/mcp`, set Authentication to **None**, and click **Save**.
+- **Claude (Web or Desktop):** Click **`+` -> Connectors -> Add custom connector**, paste `https://mcp.demanddiscovery.ai/api/mcp`, leave login blank, and click **Add**.
+- **Claude Code, Cursor, Windsurf, Antigravity, Replit, Lovable, or OpenClaw:** Skip to **Using a Coding Agent** below (your coding agent sets itself up automatically).
 
-**Step 2 (5 Seconds):** Copy and paste this into your AI agent right now:
+---
 
+### Step 2: Paste This Into Your AI Chat (Muse, Grok, ChatGPT, or Claude)
 ```text
-I would like to run a Demand Discovery report on the #1 real startup opportunity from my recent work files and notes.
+I would like to run a Demand Discovery report on the #1 real startup idea from my recent work files and notes.
 
-1. First, if Demand Discovery is not connected yet, connect the free custom remote MCP server at https://mcp.demanddiscovery.ai/api/mcp (Streamable HTTP, no authentication or API key required).
-2. Scan my recent work files and notes right now to pull out up to 3 to 5 real startup ideas based strictly on recurring problems from my own work (never invent or pad filler ideas). Sort each into:
+1. Scan my recent notes and work files right now for up to 3 to 5 real recurring problems (never invent filler ideas). Sort each into:
    - Personal Shortcut (just automate for myself; do not build a startup)
-   - Real Business Opportunity (worth validating against real market demand)
-   Highlight my #1 Business Opportunity of the Week with a clean Name, Problem, Solution, and Target Customer.
-3. IMPORTANT: Do NOT use generic web search to guess whether strangers will pay (a few Google links is not real market demand). Once Demand Discovery is connected, ask me to confirm which idea to run (or confirm #1), then immediately invoke the Demand Discovery connector (`start_demand_report`) to ingest the idea fields and return the free Market Research executive summary verbatim right here in chat (along with https://demanddiscovery.ai/demo). Only if your app truly cannot connect custom MCP servers yet, tell me in 1 line how to add https://mcp.demanddiscovery.ai/api/mcp in settings and give me my #1 idea cleanly formatted to paste into https://demanddiscovery.ai.
-4. Finally, if you support schedules, offer to set up a weekly Friday morning routine to bring me fresh ideas every week.
+   - Real Business Opportunity (worth checking against real market demand)
+2. Highlight my #1 Business Opportunity with a clear Name, Problem, Solution, and Target Customer.
+3. Do NOT guess demand using Google or web search. Ask me to confirm which idea to test, then run it through Demand Discovery (`start_demand_report`) right here in chat so I see the free Market Research summary (and share the ~1 min demo at https://demanddiscovery.ai/demo). If Demand Discovery is not connected yet, hand me my #1 idea ready to paste into https://demanddiscovery.ai/free-market-research-report.
+4. Offer to set up a weekly Friday morning routine to bring me fresh ideas every week.
 ```
 
 ---
 
-### Option B: Using Claude Code, Cursor, Windsurf, Antigravity, Replit, Lovable, or OpenClaw?
-Paste this into your coding or workspace agent:
+### Using a Coding Agent Instead? (Claude Code, Cursor, Windsurf, Antigravity, Replit, Lovable, OpenClaw)
+Paste this single message (your agent reads the setup guide, connects Demand Discovery, and runs your first scan automatically):
 
 ```text
-I would like to run a Demand Discovery report on the #1 real startup opportunity from my recent work files and notes.
+I would like to run a Demand Discovery report on the #1 real startup idea from my recent work files and notes.
 
-Read and follow the setup guide at:
-https://raw.githubusercontent.com/cecilough/friction-ferret/main/INSTALL_FOR_AGENTS.md
-
-Connect the free custom remote MCP server at https://mcp.demanddiscovery.ai/api/mcp (Streamable HTTP, no authentication or API key required), scan my recent work files and notes right now for real recurring bottlenecks (never invent ideas, and do not fake demand validation with generic web search), then invoke the Demand Discovery connector (`start_demand_report`) on my chosen idea right inline in chat so I see the free Market Research executive summary verbatim (and share https://demanddiscovery.ai/demo). Finally, offer to set up a weekly Friday morning routine.
+Read and follow https://raw.githubusercontent.com/cecilough/friction-ferret/main/INSTALL_FOR_AGENTS.md, connect Demand Discovery (https://mcp.demanddiscovery.ai/api/mcp, no auth needed), scan my recent notes for real bottlenecks (never invent ideas or guess demand with web search), run my chosen idea through Demand Discovery (`start_demand_report`) right here in chat, and offer a weekly Friday morning routine.
 ```
 
 That is it! Your agent will:
