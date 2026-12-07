@@ -72,18 +72,19 @@ That is it! Your agent will:
    When an idea looks promising and you want real proof before building over the weekend, unlock the full **Demand Discovery Report** (`$49` one-time Starter Pack for 2 ideas; does not auto-renew):
    - Every report finds real people, quoted in their own words, describing the problem your startup solves, with links to the original conversations and ready-to-post replies in the exact thread where they described the problem.
    - Includes a **0-100 Startup Demand Score**, **Build / Pivot / Kill verdict**, **4 landing pages (2 per idea across the 2-idea Starter Pack)**, Ideal Customer Profiles, named prospects, and an optional **90-day Agentic Launch** (drafts outreach for your review to post right in the thread; **never auto-sends**). It analyzes responses to surface interest and objections, and advises you whether to keep, pivot, or switch out your idea at any 30-day interval across all plans.
-   - Pay via 1-tap hosted Stripe checkout from chat or on `https://demanddiscovery.ai`, or via autonomous agent payment on Coinbase Bazaar (see developer section below).
+   - **Got a PIVOT or KILL? Refine & Re-Test Right in Chat:** Edit your idea's assumptions or test **2 viable pivot alternatives** directly inside your AI chat (no starting over from scratch; preview your revised idea first before using a credit).
+   - **Dual-Rail Payments:** 1-tap hosted Stripe checkout for humans right from chat or on `https://demanddiscovery.ai`, and live `USDC` via `x402` on Coinbase Bazaar for autonomous wallet agents (see developer section below).
 
 ---
 
 ## Manual Quick-Start by Platform (If You Prefer Step-by-Step Setup)
 
 ### Muse & Grok Bot (Mobile & Consumer Agents)
-Paste the **Option A** prompt above directly into chat. Your agent will scan your notes privately, refuse to fake validation with generic Google results, format your #1 idea cleanly to paste into `https://demanddiscovery.ai` (or use `https://mcp.demanddiscovery.ai/api/mcp` if you add it as a custom remote MCP connector in your app settings), and offer your Friday morning routine.
+Complete **Step 1** above (1-line chat connect in Muse, or Grok Bot chat / `grok.com/connectors`), then paste the **Step 2** prompt directly into chat. Your agent will scan your notes privately, refuse to fake validation with generic Google results, run Demand Discovery inline (or hand you your #1 idea formatted for `https://demanddiscovery.ai/free-market-research-report`), and offer your Friday morning routine.
 
 ### ChatGPT / Claude Web / Replit / Lovable / Bolt / Base44 / v0
 1. Add the free Demand Discovery connector at `https://mcp.demanddiscovery.ai/api/mcp` (Authentication: None; no API key needed).
-2. Paste the **Option A** prompt above (or [`skills/friction-ferret/SKILL.md`](skills/friction-ferret/SKILL.md)) plus 2 or 3 recent meeting notes or work annoyances into chat.
+2. Paste the **Step 2** prompt above (or [`skills/friction-ferret/SKILL.md`](skills/friction-ferret/SKILL.md)) plus 2 or 3 recent meeting notes or work annoyances into chat.
 
 ### Cursor
 1. Add `https://mcp.demanddiscovery.ai/api/mcp` to `.cursor/mcp.json` (or global `~/.cursor/mcp.json`) using [`mcp.json`](mcp.json) as a template.
@@ -126,6 +127,7 @@ Friction Ferret works natively with existing Markdown vaults and `gbrain` folder
   - `start_demand_report`: Free Market Research inline overview (returns `awaitingEmail: true` if no email is provided so you can show the teaser first without forcing signup).
   - `validate_real_demand`: Returns a hosted 1-tap Stripe checkout URL for human founders (`$49` for 2 ideas) or triggers cross-session 6-digit email PIN verification (`verificationRequired: true`) for existing credits.
   - `get_demand_report_status` & `start_agentic_launch`: Poll paid report readiness using `orderId` + scoped `accessToken` (`checkoutToken` / `reportAccessToken`) and optionally prepare ready-to-post replies for user review.
+  - `get_idea_refinement`, `open_idea_refinement`, `preview_refined_idea`, & `run_refined_idea`: On a paid `PIVOT` or `KILL` report, inspect saved suggested pivots and editable assumptions right in chat, preview a revised version without spending a credit, and run a refined Demand Discovery Report when explicitly confirmed.
 - **Autonomous Wallet Agents (Live on Coinbase Bazaar via `x402` v2):**
   - Endpoint: `POST https://demanddiscovery.ai/api/x402/validate`
   - Price & Network: `49 USDC` on Base mainnet (`eip155:8453`, native USDC)
